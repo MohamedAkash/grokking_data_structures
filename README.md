@@ -1,3 +1,19 @@
+# My Contribution
+
+This is a fork of the official repository for *Grokking Data Structures* 
+by Marcello La Rocca (Manning Publications).
+
+I identified and fixed a data loss bug in the Binary Search Tree `delete` 
+method (`python/trees/bst.py`). When deleting a node whose in-order 
+predecessor was its direct left child, the original code passed `None` 
+instead of `max_node.left()` — silently discarding the predecessor's 
+entire left subtree. I also added `test_delete_edge_case` to reproduce 
+and verify the fix.
+
+**[View the fix](https://github.com/MohamedAkash/grokking_data_structures/commit/f6f56d488a)**
+
+---
+
 # Grokking Data Structures
 
 [![Grokking Data Structures](./readme/thumbs/LaRocca-MEAP-HI.png)](https://www.manning.com/books/grokking-data-structures)
